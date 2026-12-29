@@ -1,0 +1,14 @@
+# Core dependencies (evalkit is pure stdlib)
+# No external dependencies required for the harness itself
+
+# Optional: For SageMaker training/inference
+# torch>=2.0
+# transformers>=4.40
+# peft>=0.10
+# bitsandbytes>=0.43
+# accelerate>=0.28
+# datasets>=2.18
+# trl>=0.8
+
+# Optional: For local inference
+# mlx-lm>=0.12
